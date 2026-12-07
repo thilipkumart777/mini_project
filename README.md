@@ -23,4 +23,4 @@ A modular **Python + Streamlit + Pandas + Groq API** web application with separa
 pip install -r requirements.txt
 python -m streamlit run app.py
 ```
-- **Live App Link:** _Add your Streamlit Community Cloud URL after deploying._
+- **Live App Link:**[ _Add your Streamlit Community Cloud URL after deploying._](https://miniproject-t7wshdwaafuzhp4ue8nnpl.streamlit.app/)
