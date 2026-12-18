@@ -7,7 +7,7 @@ A modular **Python + Streamlit + Pandas + Groq API** web application with separa
 - **Dataset:** `data/property_listings.csv` (95 synthetic residential property rows generated via `generate_data.py` with `listing_id`, `locality`, `bhk`, `area_sqft`, `price_lakhs`, `furnishing`, and semicolon-separated `amenities`).
 
 ## 2. AI Workflow & Model Used
-- **Model:** `openai/gpt-oss-20b` via **Groq API** (with automatic fallback to `llama-3.3-70b-versatile`).
+- **Model:** `openai/gpt-oss-20b` via **Groq API** (with automatic fallback to `openai/gpt-oss-120b`).
 - **Pipeline:** JSON Requirement Extraction -> Deterministic Pandas Filtering & Metrics -> Fact-Only Description & Price Comparison -> Post-Generation Amenity & Responsible AI Guardrail.
 
 ## 3. Test Results & Prompt Improvement

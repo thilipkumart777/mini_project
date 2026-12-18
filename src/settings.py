@@ -9,7 +9,7 @@ DEFAULT_CSV_PATH = os.path.join("data", "property_listings.csv")
 PROMPTS_DIR = "prompts"
 
 PRIMARY_GROQ_MODEL = "openai/gpt-oss-20b"
-FALLBACK_GROQ_MODEL = "llama-3.3-70b-versatile"
+FALLBACK_GROQ_MODEL = "openai/gpt-oss-120b"
 
 REQUIRED_COLUMNS = [
     "listing_id",
